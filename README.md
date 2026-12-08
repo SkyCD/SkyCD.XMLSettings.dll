@@ -1,5 +1,5 @@
 > [!WARNING]
-> This legacy library was used by SkyCD 1.0. It is unsupported and is not used by SkyCD 3.0 or later. This repository is archived.
+> This legacy library was used by SkyCD.NET 1.0. It is unsupported and is not used by SkyCD 3.0 or later. This repository is archived.
 
 [![Latest Release](https://img.shields.io/github/v/release/SkyCD/SkyCD.XMLSettings.dll)](https://github.com/orgs/SkyCD/packages/nuget/package/SkyCD.XMLSettings.dll)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/SkyCD/SkyCD.XMLSettings.dll/blob/main/LICENSE)
